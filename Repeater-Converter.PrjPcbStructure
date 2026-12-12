@@ -1,1 +1,3 @@
-Record=TopLevelDocument|FileName=Repeater-Converter-Ethernet.SchDoc
+Record=TopLevelDocument|FileName=Repeater-Converter.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=Repeater-Converter.SchDoc|FileName=Repeater-Converter-Ethernet.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=Repeater-Converter.SchDoc|FileName=Repeater-Converter-MC.SchDoc|SheetNumber= 
